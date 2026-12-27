@@ -59,16 +59,14 @@ Simulated in CST Studio Suite 2019, at 3.5 GHz unless stated:
 - Efficiency is low, attributed to dielectric loss in FR-4.
 - Next steps: fabricate and measure the antenna, optimise the DGS, shorten the feed line, and try a lower-loss substrate.
 
-## Team
+## Author
 
-Group 04, EEE 476: RF and Microwave Engineering Lab
+**Md Fahim Talukder**: antenna design, CST modelling and simulation, tuning, analysis and report
+
 Department of Electrical and Electronic Engineering, Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh
 
-- Sukanto Biswas
-- Md. Muntakim Bin Kader
-- Md. Mahabub Rahman
-- Nur Mohammad
-- Md Fahim Talukder
-- Dipongkar Chakma
+Submitted as Group 04 coursework for EEE 476: RF and Microwave Engineering Lab. The full author list is in the project report.
 
 **Acknowledgment:** Md Tasfiq Rahman, Lecturer, Department of EEE, SUST, for his guidance.
+
+
